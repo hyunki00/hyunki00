@@ -69,4 +69,4 @@
 
 ### 📫 Contact
 
-- Email: 여기에 공개할 이메일
+- Email: kan1848@naver.com
