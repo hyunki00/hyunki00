@@ -40,11 +40,11 @@
 ### 🍳 Project
 
 #### [뭐먹 — 냉장고 속 재료로, 오늘 뭐 해 먹지?](https://github.com/hyunki00/Team-Be-happy-in-the-shade)
-`2026.11` · 5인 팀 프로젝트 · **팀장** · 하이미디어 아카데미 [RedHat X IBM] AX 8기
+`2026.11` · 5인 팀 프로젝트 · **팀장** · 하이미디어 아카데미 [RedHat X IBM] AX 8기 · **[📋 Jira 일정 관리](https://hyun1208.atlassian.net/browse/QYEB)**
 
 냉장고 재료와 많이 겹치는 레시피부터 추천하고, 요리 이야기를 나누는 커뮤니티 플랫폼
 
-- 팀 규칙서 · 회의록 · Jira로 팀원 의견을 하나로 모으고, GitHub 브랜치 · PR 병합 관리
+- 팀 규칙서 · 회의록 · [Jira](https://hyun1208.atlassian.net/browse/QYEB)(1~4주차 카드 37장)로 팀원 의견과 일정을 하나로 모으고, GitHub 브랜치 · PR 병합 관리
 - 디자인 시안 6개를 만들어 하나(시안 F)로 정하고 전체 화면에 적용
 - 프론트엔드 공통 구조: 레이아웃 · 메뉴 · 로그인 정보 · 서버 요청(axios)
 - 백엔드 공통 구조: 설정 · DB 연결 · JWT 쿠키 인증 · 토큰 자동 재발급
@@ -69,4 +69,4 @@
 
 ### 📫 Contact
 
-- Email: kan1848@naver.com
+- Email: 여기에 공개할 이메일
