@@ -52,6 +52,19 @@
 
 `React` `Vite` `Tailwind CSS` `FastAPI` `SQLAlchemy` `MySQL`
 
+#### [학원 탈출 게임 🏫 — 포인트 앤 클릭 방탈출](https://github.com/hyunki00/acdemy-escape-web-game)
+`2026.09` · 개인 프로젝트 · 기획 · 개발 · 그래픽 · 사운드 · **[▶ 플레이하기](https://hyunki00.github.io/acdemy-escape-web-game/academy-escape-pointclick.html)**
+
+학원에 갇힌 주인공이 사물을 클릭해 단서를 모으고, 퍼즐을 풀어 엘리베이터로 탈출하는 웹 게임
+
+- 기획서를 먼저 쓰고(7개 시스템: 상태 · 장면 · 인터랙션 · 퍼즐 · 잠금 · 이동 · 엔딩) 그 구조대로 개발
+- 실제 학원 대피도를 바탕으로 방 동선을 짜고, 실사 사진 → AI 이미지 → Photoshop 보정으로 배경 제작
+- 소지품, 자물쇠 · 비밀번호, 스마트폰 패턴 잠금 · 카메라 · QR 스캔 퍼즐, 타이머, 엔딩 영상
+- BGM · 효과음과 음량 조절, 대사 출력 연출, 비상등 깜빡임 연출
+- 한 파일 670줄 코드를 역할별 9개 파일로 나눠 관리, 개발 일지(devlog)로 작업마다 HOW · WHY 기록
+
+`HTML` `CSS` `JavaScript` `GitHub Pages`
+
 ---
 
 ### 📫 Contact
